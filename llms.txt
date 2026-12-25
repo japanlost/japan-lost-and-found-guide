@@ -1,6 +1,8 @@
 # Japan Lost
 
 > A lost-item recovery service based in Tokyo, Japan. We contact hotels, stations and other facilities in Japanese for free to check whether a lost item is still being held. If the item is found and the facility can only ship within Japan, we quote one all-in total before any payment, receive the item in Tokyo, photograph it for confirmation, and forward it internationally with tracking. Nothing is owed if the item is not found or cannot be released. For police-held items, the shipping request to the police is filed by the owner, and Japan Lost can be the Japanese address the police send the item to and forward it from there. Passports, cash and dangerous goods are not handled.
+>
+> Pricing: The first facility check is free. If the item is recovered and forwarded, the service fee is USD 80 for English-language cases (typical all-in total USD 120-135), USD 50 for Korean-language cases (typical total USD 60-75), and USD 65 for Chinese-language cases (typical total USD 75-90). Typical totals include service, shipping, and handling, and the full quote is provided before payment. Import duties and taxes charged by the destination country are not included. Payment is by payment link: card, Alipay, or WeChat Pay.
 
 ## Service pages
 
